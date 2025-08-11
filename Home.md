@@ -3,6 +3,7 @@
 Hello and welcome\! We're thrilled you're here. This wiki is the central hub for documentation, guides, and information about the JSON Studio add-on. Whether you're a user looking to simplify your workflow or a developer wanting to contribute, this is the place to start.
 
 Our goal is to create the best tool for viewing, formatting, and validating JSON directly within Google Sheets™.
+
 -----
 
 ## What is JSON Studio?
@@ -17,12 +18,8 @@ JSON Studio is a Google Sheets™ add-on built with Google Apps Script. It provi
 ### Premium Features
 
   * **🗜️ Minify JSON**: Compress a JSON string by removing all whitespace and line breaks.
+
 -----
-
-
-## Free Premium
-
-Until the add-on will support billing, the premium features are available for free. The membership can be activated for free via the add-on's interface.
 
 ## Getting Started
 
@@ -40,6 +37,12 @@ We love contributions from the community\! If you'd like to help improve JSON St
 We welcome your feedback\! If you find a bug or have a feature suggestion, please **[open an issue](https://www.google.com/search?q=https://github.com/ilanlal/ss-json-editor/issues)**.
 
 Please read our (forthcoming) `CONTRIBUTING.md` file for more detailed guidelines.
+
+-----
+
+## Premium Plan (Free)
+
+Until the add-on will support billing, the premium features are available for free. The membership can be activated for free via the add-on's interface.
 
 -----
 
