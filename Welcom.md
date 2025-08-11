@@ -20,16 +20,10 @@ JSON Studio is a Google Sheets™ add-on built with Google Apps Script. It provi
 
 ## Getting Started
 
-### For Users
-
-The add-on is currently under active development and is not yet published on the Google Workspace Marketplace. However, you can test its functionality in a live environment:
-
-  * **Test Environment**: [Click here to test the add-on](https://script.google.com/macros/s/AKfycbz7FKpr7krvVbgdsGh8XerHG18C1r1hbzPUPInNXaGG/dev)
-  * **Live Environment**: [Click here for the live version](https://script.google.com/macros/s/AKfycbz7FKpr7krvVbgdsGh8XerHG18C1r1hbzPUPInNXaGG/exec)
-
+> Note: The add-on is currently under active development and is not yet published on the Google Workspace Marketplace. You can follow at [![GitHub issues](https://img.shields.io/github/issues/ilanlal/ss-json-editor)](https://github.com/ilanlal/ss-json-editor/issues/1)
 We welcome your feedback\! If you find a bug or have a feature suggestion, please **[open an issue](https://www.google.com/search?q=https://github.com/ilanlal/ss-json-editor/issues)**.
 
-### For Contributors
+### Developers
 
 We love contributions from the community\! If you'd like to help improve JSON Studio, here’s how you can get started:
 
