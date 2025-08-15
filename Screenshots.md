@@ -1,6 +1,4 @@
 # Home Card
-| Free membership | Premium membership |
+| Home Card | Report Card |
 | --- | --- |
-| <img width="320" alt="image" src="https://github.com/user-attachments/assets/eb457ab0-74a5-4172-aee1-a865bdedbba3" /> | <img width="320" alt="image" src="https://github.com/user-attachments/assets/43f892ea-37e6-4a22-9c55-81037512685e" /> |
-
-<img width="640" alt="image" src="https://raw.githubusercontent.com/ilanlal/ss-json-editor/refs/heads/vnext/assets/Screenshot-1280x800-v9001.png" />
+| <img width="263" height="421" alt="image" src="https://github.com/user-attachments/assets/38fa392a-fd0c-4eaf-8e81-aabc36b22f46" /> | <img width="263" height="421" alt="image" src="https://github.com/user-attachments/assets/9a1e38f4-5ff6-4881-9fd1-ad7d8a22cea3" />
